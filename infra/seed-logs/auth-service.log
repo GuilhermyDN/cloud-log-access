@@ -1,0 +1,8 @@
+2026-06-30T08:00:11.002Z INFO  auth-service starting up (version=2.1.0)
+2026-06-30T08:03:55.410Z INFO  login success user=admin ip=10.0.0.14
+2026-06-30T08:04:12.887Z WARN  login failed user=admin ip=10.0.0.99 reason=bad_password
+2026-06-30T08:04:39.221Z WARN  login failed user=unknown ip=10.0.0.99 reason=no_such_user
+2026-06-30T08:05:01.556Z INFO  token issued user=admin ttl=8h
+2026-06-30T08:10:44.113Z INFO  login success user=viewer ip=10.0.0.21
+2026-06-30T08:31:18.900Z ERROR jwt verification failed reason=expired ip=10.0.0.21
+2026-06-30T08:31:20.442Z INFO  token refreshed user=viewer

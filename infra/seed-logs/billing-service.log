@@ -1,0 +1,6 @@
+2026-06-30T09:00:00.010Z INFO  billing-service nightly run started
+2026-06-30T09:00:01.774Z INFO  processing 1284 pending invoices
+2026-06-30T09:02:36.318Z WARN  payment gateway latency high (1204ms)
+2026-06-30T09:05:12.907Z ERROR invoice 55210 failed reason=card_declined
+2026-06-30T09:05:13.220Z INFO  invoice 55210 moved to retry queue
+2026-06-30T09:11:48.664Z INFO  nightly run finished processed=1283 failed=1

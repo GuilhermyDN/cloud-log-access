@@ -1,0 +1,6 @@
+2026-06-29T22:00:00.001Z INFO  worker booted concurrency=4
+2026-06-29T22:00:05.512Z INFO  job=email.send id=a91f status=done 120ms
+2026-06-29T22:00:06.998Z INFO  job=report.build id=b2c0 status=done 842ms
+2026-06-29T22:01:10.330Z ERROR job=email.send id=c73d status=failed reason=smtp_timeout
+2026-06-29T22:01:11.045Z INFO  job=email.send id=c73d requeued attempt=2
+2026-06-29T22:03:44.887Z INFO  worker idle, no pending jobs

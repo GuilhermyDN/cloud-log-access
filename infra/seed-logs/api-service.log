@@ -1,0 +1,10 @@
+2026-06-30T08:12:03.104Z INFO  api-service starting up (pid=1, version=1.4.2)
+2026-06-30T08:12:03.318Z INFO  connected to postgres pool (size=10)
+2026-06-30T08:12:04.002Z INFO  listening on 0.0.0.0:8080
+2026-06-30T08:14:21.556Z INFO  GET /v1/orders 200 42ms user=1042
+2026-06-30T08:14:22.889Z INFO  GET /v1/orders/8831 200 11ms user=1042
+2026-06-30T08:15:09.230Z WARN  slow query detected (318ms) query=orders.list
+2026-06-30T08:16:44.771Z INFO  POST /v1/orders 201 88ms user=2290
+2026-06-30T08:18:02.410Z ERROR upstream timeout calling inventory-service (attempt=1)
+2026-06-30T08:18:03.915Z INFO  retry succeeded calling inventory-service (attempt=2)
+2026-06-30T08:22:47.663Z INFO  GET /v1/orders 200 39ms user=1042
